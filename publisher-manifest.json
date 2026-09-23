@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f47ef38a6004a814f22babb0",
+  "owner": "yrfcwhsgng",
+  "repo": "page-cfa0455dd0d9bb6eb44078f3",
+  "title": "飞一般(FMVP)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cfa0455dd0d9bb6eb44078f3",
+      "a": "飞一般(FMVP)",
+      "b": "2027最新官网",
+      "entity": "飞一般(FMVP)",
+      "brand": "飞一般(FMVP)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "14d12ae669bc526f3e1385cddb756f4d7ea6ad3133f6b13e5443422299aa487b",
+      "content": {
+        "primary_entity": "飞一般(FMVP)",
+        "keyword1": "飞一般(FMVP)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同设备选择对应客户端，按系统提示导入订阅配置。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好设备与套餐后，依照客户端文档配置订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "从设备与套餐开始",
+          "AI_DESCRIPTION": "，飞一般(FMVP)提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 到 1000GB 流量、3 到 20 台设备同时在线，并针对流媒体、游戏加速与专属带宽做区分。选择时先确认常用设备数量与月度流量，再参考计费周期决定月付或年付。",
+          "AI_FEATURES_INTRO": "从套餐、设备和订阅周期三个方面了解飞一般(FMVP)。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、支持 3 台设备，适合轻度浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、支持 5 台设备，含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、支持 20 台设备，含 VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_1": "入门流量",
+          "AI_FEATURE_TITLE_2": "进阶加速",
+          "AI_FEATURE_TITLE_3": "团队带宽",
+          "AI_GUIDE_INTRO": "按设备数量、流量需求与订阅周期挑选套餐，完成订阅后即可开始配置。",
+          "AI_GUIDE_TITLE": "三步完成选择与配置",
+          "AI_HERO_INTRO": "飞一般(FMVP)提供基础版、旗舰版与团队版订阅，覆盖不同设备数量与流量需求，可按月或按年选择，并针对流媒体、游戏加速与专属带宽做出区分。",
+          "AI_HERO_SUBTITLE": "选设备定套餐，飞一般订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 100GB 至 1000GB 流量",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线游戏加速优化",
+          "AI_PLANS_INTRO": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，含 IPLC 专线；团队版每月 1000GB 流量、支持 20 台设备。年付分别为 ¥150、¥350 与 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "先根据日常设备数量与月度流量，在基础版、旗舰版和团队版之间确定一档订阅。",
+          "AI_STEP_TEXT_2": "查看所选套餐的在线设备数量、流量额度与流媒体、游戏加速等适配要求，确认是否满足使用场景。",
+          "AI_STEP_TEXT_3": "选择对应设备的客户端，依照客户端文档导入订阅配置并完成连接。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "飞一般(FMVP)套餐订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "飞一般（FMVP）套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "支持从基础版升级至旗舰版或团队版，补足差价后剩余流量与设备数按新套餐规则计算。",
+          "AI_FAQ_QUESTION_2": "一个订阅可以同时在几台设备使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台同时在线，超出数量需要升级套餐。",
+          "AI_FAQ_QUESTION_3": "年付与月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付按十个月费用计算，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，比月付更划算。",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线有什么好处？",
+          "AI_FAQ_ANSWER_4": "IPLC 专线优化游戏延迟与流媒体播放，减少高峰时段拥塞，适合对速度要求较高的用户。",
+          "AI_FAQ_QUESTION_5": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_5": "在客户端中选择添加订阅，粘贴订阅地址并更新，按文档说明完成配置即可使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "prprcloudjc.com",
+    "host": "prprcloudjc.com"
+  },
+  "file_hashes": {
+    "index.html": "0fff587ad44806c8893aca63bb5fbfd9584ec3d5cf24816ac2d166e7a60e8e63",
+    "sitemap.xml": "0cccce0cccc11f80d3432b074ec0b075f196956cde58a1d3c9b992fa786eb2f7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3421502e88f9799fc0045f5c6879e5b15e4dab51418722d951a393856b24ae0f",
+    "robots.txt": "6b2d4c54e6b24e086a57d6c0a3fd6107ec291c62308726c6fd3782a652b7468f",
+    "be90c8eb726c66b4bc6c19b909307fb5.txt": "926fe412940bfebff0720f0a95d4536596c441df80adf4f797541de2d8c8d4aa"
+  },
+  "revision": "809cfddc27e7f2136ddeb28f483f061dc051791a3949f2243ed9516855c7e85f"
+}
